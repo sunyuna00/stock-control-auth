@@ -1,0 +1,26 @@
+.register {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register__card {
+  width: 420px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  .ant-card-head-title {
+    font-size: 28px;
+    text-align: center;
+    color: #1677ff;
+  }
+}
+
+.register__buttons {
+  display: flex;
+  gap: 12px;
+}
